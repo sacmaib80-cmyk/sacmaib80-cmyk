@@ -10,6 +10,10 @@ The source code of these projects is private. The links open playable builds.
 
 ## Flagship work
 
+**[Portfolio](https://wutthichai-portfolio.web.app/)** · [open the site](https://wutthichai-portfolio.web.app/)
+
+Everything in one place: a scroll-driven 3D page with each project on a screen.
+
 **[The Crystal Ballroom](projects/crystal-ballroom/README.md)** · [explore the live 3D scene](https://crystal-ballroom-lunaria.web.app/)
 
 [![A walkable crystal ballroom with a glass dome, chandeliers, stained glass, and Lunaria](projects/crystal-ballroom/hall.png)](https://crystal-ballroom-lunaria.web.app/)
