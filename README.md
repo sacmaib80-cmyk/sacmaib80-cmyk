@@ -4,6 +4,8 @@ I build complete systems from scratch: shipped mobile software, browser games, r
 
 First-year Computer Science student.
 
+The source code of these projects is private. The links open playable builds.
+
 ---
 
 ## Flagship work
@@ -44,9 +46,9 @@ A bilingual vertical-city game-site concept where one depth value drives chronol
 
 `Vanilla JS · WebGL2 · i18n · 61 browser checks`
 
-**[SakuraQ](https://github.com/sacmaib80-cmyk/sakuraq)** · [web app](https://sakuraq-b7f96.web.app/welcome.html)
+**[SakuraQ](https://sakuraq-b7f96.web.app/welcome.html)** · [web app](https://sakuraq-b7f96.web.app/welcome.html)
 
-<a href="https://github.com/sacmaib80-cmyk/sakuraq"><img src="https://raw.githubusercontent.com/sacmaib80-cmyk/sakuraq/main/screens/sakuraq-1-home.png" width="240" alt="SakuraQ home screen: daily points, a mascot in a room scene, and the bottom navigation"></a>
+<a href="https://sakuraq-b7f96.web.app/welcome.html"><img src="projects/sakuraq/sakuraq-1-home.png" width="240" alt="SakuraQ home screen: daily points, a mascot in a room scene, and the bottom navigation"></a>
 
 A quest-style focus system shipped as an Android APK and installable PWA. Recent iterations added calendar-based plans, user-defined goal tags, cloud sync, OS-level alarms, and full-scene cosmetics.
 
@@ -62,15 +64,15 @@ Five accepted real-time graphics experiments kept beside executable checks for s
 
 ## Systems and games
 
-**[AI Flow](https://github.com/sacmaib80-cmyk/ai-flow)**
+**AI Flow**
 
 A live, evidence-first map of local automations, logs, scheduler state, failures, and verified data paths.
 
 `Node.js · WebSocket · SQLite`
 
-**[Pixel Clash](https://github.com/sacmaib80-cmyk/pixel-clash)**
+**Pixel Clash**
 
-[![Two pixel fighters trading blows under a torii gate at night](https://raw.githubusercontent.com/sacmaib80-cmyk/pixel-clash/main/screens/pixelclash-loop.gif)](https://github.com/sacmaib80-cmyk/pixel-clash)
+![Two pixel fighters trading blows under a torii gate at night](projects/pixel-clash/pixelclash-loop.gif)
 
 A peer-to-peer pixel fighter with four-character rooms, fixed-step simulation, code-drawn art, combos, and finishers.
 
@@ -84,17 +86,17 @@ A real-time werewolf game in a 3D village modeled entirely in code, with line of
 
 `Three.js · WebGL · Node.js · WebSocket`
 
-**[SakuraQ Native](https://github.com/sacmaib80-cmyk/sakuraq-native)**
+**SakuraQ Native**
 
 A deliberate native rewrite of SakuraQ with timestamp-safe timers and 22 tests around scoring and abuse cases.
 
 `Kotlin · Jetpack Compose · DataStore`
 
-**[Code Dojo](https://github.com/sacmaib80-cmyk/code-dojo)** · [live](https://sakuraq-b7f96.web.app/dojo/)
+**[Code Dojo](https://sakuraq-b7f96.web.app/dojo/)** · [live](https://sakuraq-b7f96.web.app/dojo/)
 
-[![Three people in one Code Dojo code room: remote carets, a remote pointer, and run output](https://raw.githubusercontent.com/sacmaib80-cmyk/code-dojo/main/screens/dojo-code-room.png)](https://github.com/sacmaib80-cmyk/code-dojo#code-room)
+[![Three people in one Code Dojo code room: remote carets, a remote pointer, and run output](projects/code-dojo/dojo-code-room.png)](https://sakuraq-b7f96.web.app/dojo/)
 
-A teaching site with 217 exercises across 21 progressively unlocked stages. The live version now also has shared code and flowchart rooms, multi-user cursors, TypeScript diagnostics, and saved code runs; the repository holds the standalone exercise app.
+A teaching site with 217 exercises across 21 progressively unlocked stages. The live version now also has shared code and flowchart rooms, multi-user cursors, TypeScript diagnostics, and saved code runs.
 
 `HTML · CSS · JavaScript · TypeScript tooling · realtime collaboration`
 
@@ -102,11 +104,11 @@ A teaching site with 217 exercises across 21 progressively unlocked stages. The 
 
 ## Reusable engineering
 
-**[webgl-kit](https://github.com/sacmaib80-cmyk/webgl-kit)**
+**webgl-kit**
 
 Dependency-free WebGL2 modules for shaders, IBL, fluids, heightfields, ribbons, and adaptive quality, with real browser compilation checks.
 
-**[web-kit](https://github.com/sacmaib80-cmyk/web-kit)**
+**web-kit**
 Small scroll, motion, localisation, asset, video, and browser-audit utilities extracted from visual-site production work.
 
 ---
